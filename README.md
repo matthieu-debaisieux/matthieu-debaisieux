@@ -11,6 +11,8 @@
 
 > **À la recherche d'un stage / d'une alternance** en développement web (Nice et alentours, ou en télétravail).
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Redaction+35&pause=1000&color=70A5FD&width=435&lines=D%C3%A9veloppeur+en+formation;BTS+SIO+SLAM;Passionn%C3%A9+par+le+d%C3%A9veloppement+web)](https://git.io/typing-svg)
+
 <details>
 <summary>English version</summary>
 
@@ -95,13 +97,6 @@ Un blindtest en ligne, en préparation.
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <!-- Ajouter ici portfolio / mail si tu en as -->
-
----
-
-<p>
-  <img src="./assets/End_Banner.jpg" alt="Baleine à bosse, La Réunion" />
-</p>
-<sub>Crédit photo : Globice / Violaine Dulau (baleine à bosse, La Réunion)</sub>
 
 ---
 
